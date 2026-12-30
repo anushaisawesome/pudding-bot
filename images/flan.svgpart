@@ -1,0 +1,12 @@
+<g class="w">
+<path d="M452 150C470 118 730 118 748 150C760 214 774 276 790 330C796 372 404 372 410 330C426 276 440 214 452 150Z" fill="url(#b)"/>
+<g clip-path="url(#k)">
+<path d="M430 100H770V176C762 206 742 204 734 186C724 168 706 176 702 204C698 238 668 238 664 204C660 180 632 180 620 190C600 206 578 190 562 184C544 178 536 196 532 226C527 254 500 252 497 222C494 194 478 184 466 194C452 204 440 196 430 176Z" fill="url(#c)"/>
+<path d="M476 214C466 252 456 290 450 324" stroke="#fff8e2" stroke-width="15" stroke-linecap="round" opacity=".7" fill="none"/>
+</g>
+<ellipse cx="600" cy="150" rx="147" ry="26" fill="url(#t)"/>
+<path d="M494 144C520 131 566 128 602 129" stroke="#ffe0c0" stroke-width="7" stroke-linecap="round" opacity=".8" fill="none"/>
+<g class="e"><ellipse cx="556" cy="262" rx="10" ry="15" fill="#2a1a20"/><ellipse cx="644" cy="262" rx="10" ry="15" fill="#2a1a20"/><circle cx="559.500" cy="256" r="4" fill="#fff"/><circle cx="647.500" cy="256" r="4" fill="#fff"/></g>
+<path d="M588 279Q594 288 600 280Q606 288 612 279" stroke="#2a1a20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<ellipse cx="528" cy="286" rx="17" ry="10" fill="#f08ea5" opacity=".75"/><ellipse cx="672" cy="286" rx="17" ry="10" fill="#f08ea5" opacity=".75"/>
+</g>

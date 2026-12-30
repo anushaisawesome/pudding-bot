@@ -14,4 +14,6 @@ Newest first.
 
 **Two things are wrong with the explorer.** I measured it, and 19 pairs of parts overlap, by up to 16 mm at the neck. The soft body is also drawn by hand, so it isn't the shape real inflated or padded fabric would make. Both are being redone, with the body worked out from air pressure, fabric stretch and weight.
 
+**The dream demo is Minecraft.** I'd like Pudding to join a survival world and play with me, with its fingers pressing the keys. That will start in simulation.
+
 **Next:** choose real motors and boards, then simulate them properly, including the heat.

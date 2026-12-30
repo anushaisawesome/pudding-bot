@@ -1,4 +1,4 @@
-<p align="center"><img src="images/pudding.svg" alt="A wobbling flan with Pudding's face" width="100%"></p>
+<p align="center"><img src="images/pudding.svg" alt="A wobbling flan sweeps out a rainbow with its arms, and the word Pudding pops up in icing letters" width="100%"></p>
 
 <h1 align="center">Pudding</h1>
 
