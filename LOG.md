@@ -2,6 +2,24 @@
 
 Newest first.
 
+## 30 December 2026, later
+
+**Pudding looks naked.** I rendered it as if it was built, and it came out like something from In the Night Garden. The head is too much like a balloon, the colour is too close to skin and there's nothing on the tummy. I'm trying new head and body shapes, a more custardy colour, seams and an apron.
+
+**The inside is real parts now.** The first full body simulation was mostly boxes inside. The new model has 456 parts and 32 cables and hoses. About half the parts still have a guess in them, and 20 lines of the parts list aren't drawn yet.
+
+**It weighs about 23.6 kg in simulation**, before any steel weights in the base.
+
+**The shoulders aren't strong enough.** At full motor power, the printed shoulder bracket would snap. I'll have to redesign it or limit the motors.
+
+**It costs too much.** The parts come to more than £3,000, and Pudding is meant to be affordable. I'm looking for a cheaper design that can still do the chores.
+
+**It's 140 cm tall now**, not 150.
+
+**Next:** pick a new look, then find the cheaper design.
+
+All of this is simulated. Nothing has been built.
+
 ## 30 December 2026
 
 **It has a name.** Pudding, because it's soft, round and a bit wobbly.

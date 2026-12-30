@@ -10,7 +10,7 @@
 
 I want people to have a Pudding in their house. The goal is to make it as cheap as I can, with parts you can buy and put together yourself.
 
-Pudding will be about 150 cm tall and copy your movements through a [wearable I'm also building](https://github.com/anushaisawesome/emg-scope).
+Pudding will be about 140 cm tall and copy your movements through a [wearable I'm also building](https://github.com/anushaisawesome/emg-scope).
 
 ## Where it's at
 
