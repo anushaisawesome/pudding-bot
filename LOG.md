@@ -12,4 +12,6 @@ Newest first.
 
 **You can now take it apart in 3D.** A parts list wasn't helping me understand how it all connects, so there's an [explorer](https://anushaisawesome.github.io/pudding-bot/explorer/). You can unplug any part or wire and see what stops working. The shapes show the kind of part, and the exact ones aren't chosen yet.
 
+**Two things are wrong with the explorer.** I measured it, and 19 pairs of parts overlap, by up to 16 mm at the neck. The soft body is also drawn by hand, so it isn't the shape real inflated or padded fabric would make. Both are being redone, with the body worked out from air pressure, fabric stretch and weight.
+
 **Next:** choose real motors and boards, then simulate them properly, including the heat.
